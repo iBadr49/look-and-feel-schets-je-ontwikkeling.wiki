@@ -1,20 +1,16 @@
-# PMU
-
-***
-
-## Praatplaat
+# Praatplaat
 Voor het structureren ben ik op een A3 gaan verdelen. Ik heb het a3 vel verdeeld met het begin van _SemesterI_ tot eind _SemesterII_.
 
 <img src="https://user-images.githubusercontent.com/112857932/203990989-7d16b060-cfea-4d68-8285-dcd2ee568f63.jpg" width="40%">
 
-## Metafoor schetsen
+# Metafoor schetsen
 
 Hieronder zie je mijn 4 metafoor schetsen! <br>
 
 <img src="https://user-images.githubusercontent.com/112857932/204134428-52c3c527-32c5-4f39-8458-bafb5ae7e699.jpg" width="40%">
 <img src="https://user-images.githubusercontent.com/112857932/204134452-c9191892-25c9-4e6f-a935-a2a05a800704.jpg" width="38%">
 
-## Schets Uitwerking
+# Schets Uitwerking
 Hier heb ik een van mijn metafoor schetsen uitgewerkt, Een basketball game. Badr Vs Fdnd <br>
 In mijn team zit ik en mijn basis Html/css/js/figma .. en mijn tegenstander is het niveau (html/css/js) die ik nodig heb om het jaar succesvol af te ronden.  
 
