@@ -10,7 +10,7 @@ Hieronder zie je mijn 4 metafoor schetsen om daaruit 1 te kiezen en verder uitwe
 <img src="https://user-images.githubusercontent.com/112857932/204134428-52c3c527-32c5-4f39-8458-bafb5ae7e699.jpg" width="40%">
 <img src="https://user-images.githubusercontent.com/112857932/204134452-c9191892-25c9-4e6f-a935-a2a05a800704.jpg" width="38%">
 
-# Schets Uitwerking
+# Schets uitwerking
 Hier heb ik een van mijn metafoor schetsen uitgewerkt, een basketball game, Badr Vs Fdnd. <br>
 In mijn team zit ik samen met mijn basis Html/css/js/figma kenis .. en mijn tegenstander is het niveau (html/css/js ..) die ik nodig heb om het jaar succesvol af te ronden. 
 
