@@ -5,7 +5,7 @@ Voor het structureren ben ik op een A3 gaan verdelen. Ik heb het a3 vel verdeeld
 
 # Metafoor schetsen
 
-Hieronder zie je mijn 4 metafoor schetsen! <br>
+Hieronder zie je mijn 4 metafoor schetsen om daaruit 1 te kiezen en verder uitwerken! <br>
 
 <img src="https://user-images.githubusercontent.com/112857932/204134428-52c3c527-32c5-4f39-8458-bafb5ae7e699.jpg" width="40%">
 <img src="https://user-images.githubusercontent.com/112857932/204134452-c9191892-25c9-4e6f-a935-a2a05a800704.jpg" width="38%">
