@@ -1,4 +1,3 @@
-# Analyse
 - Tijdens het analyseren heb ik mijzelf de volgende vragen gesteld:
 
 Wat ging er goed? <br>
