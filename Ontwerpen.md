@@ -1,7 +1,7 @@
 # Praatplaat
 Voor het structureren ben ik op een A3 gaan verdelen. Ik heb het a3 vel verdeeld met het begin van _SemesterI_ tot eind _SemesterII_. Hier ben ik ook de vragen beantwoord.
 
-<img src="https://user-images.githubusercontent.com/112857932/203990989-7d16b060-cfea-4d68-8285-dcd2ee568f63.jpg" width="40%">
+<img src="https://user-images.githubusercontent.com/112857932/203990989-7d16b060-cfea-4d68-8285-dcd2ee568f63.jpg" width="50%">
 
 # Metafoor schetsen
 
