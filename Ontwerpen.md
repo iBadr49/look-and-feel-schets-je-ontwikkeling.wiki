@@ -11,7 +11,9 @@ Hieronder zie je mijn 4 metafoor schetsen om daaruit 1 te kiezen en verder uitwe
 <img src="https://user-images.githubusercontent.com/112857932/204134452-c9191892-25c9-4e6f-a935-a2a05a800704.jpg" width="38%">
 
 # Schets uitwerking
-Hier heb ik een van mijn metafoor schetsen uitgewerkt, een basketball game, Badr Vs Fdnd. <br>
-In mijn team zit ik samen met mijn basis Html/css/js/figma kenis .. en mijn tegenstander is het niveau (html/css/js ..) die ik nodig heb om het jaar succesvol af te ronden. 
+- Badr Vs Fdnd  <br>
+Hier heb ik een van mijn metafoor schetsen uitgewerkt, een basketball game. br>
+In mijn team zit ik samen met mijn basis (html, css, js, nodejs, etc). <br>
+Mijn tegenstander is het niveau (html'pro', css'pro', js'pro', nodejs'pro'etc) die ik nodig heb om het jaar succesvol af te ronden, in mijn bank zit dat niveau die ik nodig heb te wachten ...
 
-<img src="https://user-images.githubusercontent.com/112857932/204134467-7f30a164-c8c0-41dc-8071-7b0ce007c0fe.jpg" width="35%">
+<img src="https://user-images.githubusercontent.com/112857932/222908296-d348aadc-deb2-42c4-8655-55599b9d9014.jpg" width="35%">
