@@ -14,6 +14,6 @@ Hieronder zie je mijn 4 metafoor schetsen om daaruit 1 te kiezen en verder uitwe
 ## Badr Vs Fdnd  
 Hier heb ik een van mijn metafoor schetsen uitgewerkt, een basketball game. <br>
 In mijn team zit ik samen met mijn basis (html, css, js, nodejs, etc). <br>
-Mijn tegenstander is het niveau (html'pro', css'pro', js'pro', nodejs'pro'etc) die ik nodig heb om het jaar succesvol af te ronden, in mijn bank zit dat niveau die ik nodig heb te wachten ...
+Mijn tegenstander is het niveau (html'pro', css'pro', js'pro', nodejs'pro'etc) die ik nodig heb om het jaar succesvol af te ronden, in mijn bank zit dat niveau die ik nodig heb te wachten tot dat ik ze "UNLOCK" ...
 
 <img src="https://user-images.githubusercontent.com/112857932/222908296-d348aadc-deb2-42c4-8655-55599b9d9014.jpg" width="35%">
